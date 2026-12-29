@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+*.report.json
+inventory.json
+current.json
+baseline.json
+report.txt
+.coverage

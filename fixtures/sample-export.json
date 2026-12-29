@@ -1,0 +1,11 @@
+{
+  "profile": {
+    "display_name": "Example Person",
+    "email": "person@example.invalid",
+    "phone_number": "+1 555 010 1234",
+    "birthday": "2000-01-01",
+    "street_address": "123 Example Street"
+  },
+  "settings": {"precise_location": false, "public_profile": true},
+  "posts": ["Contact @sample_user about the demo", "Nothing else here"]
+}
